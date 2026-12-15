@@ -1,0 +1,22 @@
+# Artefatos de compilacao e simulacao Synopsys VCS
+simv*
+csrc/
+*.daidir/
+*.vcd
+*.fsdb
+*.log
+ucli.key
+AN.DB/
+DVEfiles/
+
+# Icarus Verilog
+*.vvp
+
+# Vetores e pasta gerados em tempo de execucao
+build/
+*.hex
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
